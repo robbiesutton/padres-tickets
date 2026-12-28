@@ -611,7 +611,8 @@ export default function Home() {
                 transitionDelay: '300ms',
               }}
             >
-              Start with a 30-day free trial, then $39.99/year. Cancel anytime before your trial ends and you won&apos;t be charged.
+              Start with a 30-day free trial, then $39.99/year. Cancel anytime
+              before your trial ends and you won&apos;t be charged.
             </p>
           </div>
 
@@ -649,7 +650,9 @@ export default function Home() {
               >
                 $0
               </div>
-              <p className="text-[14px] text-[#8E8985] mt-2">for your first 30 days</p>
+              <p className="text-[14px] text-[#8E8985] mt-2">
+                for your first 30 days
+              </p>
               <p className="text-[13px] text-[#8E8985] mt-1">
                 then $39.99/year
               </p>
@@ -702,7 +705,8 @@ export default function Home() {
               Start 30-day free trial
             </a>
             <p className="text-xs text-[#8E8985] text-center">
-              Cancel anytime before your trial ends and you won&apos;t be charged.
+              Cancel anytime before your trial ends and you won&apos;t be
+              charged.
             </p>
           </div>
         </div>
@@ -762,8 +766,8 @@ export default function Home() {
               transitionDelay: '300ms',
             }}
           >
-            We&apos;re building this for you. Got ideas,
-            found a bug, or want to tell us what&apos;s working?
+            We&apos;re building this for you. Got ideas, found a bug, or want to
+            tell us what&apos;s working?
           </p>
           <a
             href="mailto:hello@getbenchbuddy.com"

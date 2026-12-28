@@ -1010,7 +1010,9 @@ export default function ProfilePage() {
 
             {/* Fine print */}
             <p className="text-xs text-[#8e8985] text-center mt-4">
-              30-day free trial for first-time subscribers, then $39.99/year. Cancel anytime before your trial ends and you won&apos;t be charged.
+              30-day free trial for first-time subscribers, then $39.99/year.
+              Cancel anytime before your trial ends and you won&apos;t be
+              charged.
             </p>
           </div>
         )}
