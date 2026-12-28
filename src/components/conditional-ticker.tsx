@@ -12,7 +12,20 @@ export function ConditionalTicker() {
     pathname.startsWith('/packages') ||
     pathname.startsWith('/signup') ||
     pathname.startsWith('/login') ||
-    pathname.startsWith('/landing-v2')
+    pathname.startsWith('/landing-v2') ||
+    // Legal/content pages: a scores band (often "No games today") above the
+    // footer reads as a bug there.
+    [
+      '/terms',
+      '/privacy',
+      '/cookies',
+      '/acceptable-use',
+      '/community-guidelines',
+      '/do-not-sell',
+      '/faq',
+      '/about',
+      '/contact',
+    ].includes(pathname)
   )
     return null;
   return (

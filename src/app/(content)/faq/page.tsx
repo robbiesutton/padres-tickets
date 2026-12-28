@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'Is BenchBuddy free?',
-    a: 'BenchBuddy offers a free tier during early access. Check our pricing page for current plan details.',
+    a: 'BenchBuddy includes a 30-day free trial, then costs $39.99/year. Cancel anytime before your trial ends and you will not be charged.',
   },
   {
     q: 'Is BenchBuddy affiliated with any sports team or league?',
