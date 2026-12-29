@@ -59,8 +59,15 @@ export async function createClaim(
         where: { gameId },
       });
 
-      if (existingClaim) {
+      if (existingClaim && existingClaim.status !== 'RELEASED') {
         throw new Error('Game has already been claimed');
+      }
+
+      // A released claim keeps its row (unique gameId), which would block
+      // re-claiming forever. Remove it inside this transaction so the game
+      // can be claimed again; the release is preserved in the activity log.
+      if (existingClaim?.status === 'RELEASED') {
+        await tx.claim.delete({ where: { id: existingClaim.id } });
       }
 
       // Determine payment status based on price

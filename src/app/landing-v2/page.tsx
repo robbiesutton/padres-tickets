@@ -230,7 +230,7 @@ export default function Home() {
                   <span className="absolute inset-0 rounded-full bg-[#E41837] animate-ping opacity-75" />
                   <span className="relative w-2 h-2 rounded-full bg-[#E41837]" />
                 </span>
-                First year free during early access
+                30-day free trial
               </span>
 
               {/* Headline */}
@@ -412,7 +412,7 @@ export default function Home() {
                       className="text-[14px] text-[#8E8985]"
                       style={{ marginTop: 2 }}
                     >
-                      Tuesday, April 7, 2026
+                      Tuesday, April 6, 2027
                     </div>
                   </div>
                 </div>
@@ -490,6 +490,7 @@ export default function Home() {
 
       {/* How it works */}
       <section
+        id="how-it-works"
         ref={howItWorksRef}
         className="px-5 md:px-8 py-10 md:py-[72px] lg:py-24 bg-[#F5F4F2]"
       >
@@ -569,6 +570,7 @@ export default function Home() {
 
       {/* Pricing */}
       <section
+        id="pricing"
         ref={pricingRef}
         className="px-5 md:px-8 py-10 md:py-[72px] lg:py-24 bg-white"
       >
@@ -597,7 +599,7 @@ export default function Home() {
                 transitionDelay: '150ms',
               }}
             >
-              Your first year is free
+              Try BenchBuddy free for 30 days
             </h2>
             <p
               className="text-base text-[#6b6764] leading-relaxed max-w-sm transition-all duration-700"
@@ -609,8 +611,8 @@ export default function Home() {
                 transitionDelay: '300ms',
               }}
             >
-              Sign up during early access and get your entire first year on us.
-              No credit card required.
+              Start with a 30-day free trial, then $39.99/year. Cancel anytime
+              before your trial ends and you won&apos;t be charged.
             </p>
           </div>
 
@@ -633,7 +635,7 @@ export default function Home() {
                 className="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium"
                 style={{ backgroundColor: '#F5F4F2', color: '#1B1716' }}
               >
-                Early Access
+                30-day free trial
               </span>
             </div>
 
@@ -648,9 +650,11 @@ export default function Home() {
               >
                 $0
               </div>
-              <p className="text-[14px] text-[#8E8985] mt-2">per year</p>
+              <p className="text-[14px] text-[#8E8985] mt-2">
+                for your first 30 days
+              </p>
               <p className="text-[13px] text-[#8E8985] mt-1">
-                $39.99/year after early access
+                then $39.99/year
               </p>
             </div>
 
@@ -698,11 +702,11 @@ export default function Home() {
                 e.currentTarget.style.backgroundColor = '#1B1716';
               }}
             >
-              Start free for a year
+              Start 30-day free trial
             </a>
             <p className="text-xs text-[#8E8985] text-center">
-              Cancel anytime. You won&apos;t be charged until your free year
-              ends.
+              Cancel anytime before your trial ends and you won&apos;t be
+              charged.
             </p>
           </div>
         </div>
@@ -762,8 +766,8 @@ export default function Home() {
               transitionDelay: '300ms',
             }}
           >
-            We&apos;re in early access and building this for you. Got ideas,
-            found a bug, or want to tell us what&apos;s working?
+            We&apos;re building this for you. Got ideas, found a bug, or want to
+            tell us what&apos;s working?
           </p>
           <a
             href="mailto:hello@getbenchbuddy.com"
@@ -803,7 +807,7 @@ function DashboardPanel() {
   const games: PanelGame[] = [
     {
       dow: 'FRI',
-      date: '3',
+      date: '2',
       time: '7:10 PM',
       oppAbbr: 'SF',
       oppColor: '#FD5A1E',
@@ -814,7 +818,7 @@ function DashboardPanel() {
     },
     {
       dow: 'SAT',
-      date: '4',
+      date: '3',
       time: '5:40 PM',
       oppAbbr: 'COL',
       oppColor: '#33006F',
@@ -898,7 +902,7 @@ function DashboardPanel() {
           className="w-1 h-4 rounded-sm"
           style={{ backgroundColor: '#E5AB00' }}
         />
-        <span className="text-sm font-semibold text-[#1B1716]">April 2026</span>
+        <span className="text-sm font-semibold text-[#1B1716]">April 2027</span>
         <span className="text-sm text-[#8E8985]">· 11 games</span>
       </div>
 
@@ -977,7 +981,7 @@ function TrackAndManageMobileMockup() {
             FRI
           </span>
           <span className="text-[22px] font-bold text-[#1B1716] leading-none">
-            3
+            2
           </span>
           <span className="text-[10px] font-medium text-[#8E8985] uppercase mt-0.5">
             Apr
@@ -1337,7 +1341,7 @@ function ShareLinkSnippet() {
           <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" />
         </svg>
         <span className="text-[12px] text-[#1B1716] truncate">
-          benchbuddy.com/coleman-2026
+          getbenchbuddy.com/coleman-2027
         </span>
       </div>
       <button
@@ -1372,7 +1376,7 @@ function ClaimToastSnippet() {
           FRI
         </span>
         <span className="text-[24px] font-bold text-[#1B1716] leading-none">
-          3
+          2
         </span>
         <span className="text-[11px] font-medium text-[#8E8985] mt-0.5">
           Apr
@@ -1502,13 +1506,13 @@ type HeroDay =
   | { type: 'game'; team: keyof typeof TEAM_COLORS; dimmed?: boolean }
   | { type: 'claimed' };
 
-// April 2026 — 30 days, starts on Wednesday (offset 3)
+// April 2027 — 30 days, starts on Thursday (offset 4)
 const APRIL_GAMES: Record<number, HeroDay> = {
   1: { type: 'game', team: 'LAD', dimmed: true },
   3: { type: 'claimed' },
   4: { type: 'game', team: 'LAD' },
+  6: { type: 'game', team: 'COL' },
   7: { type: 'game', team: 'COL' },
-  8: { type: 'game', team: 'COL' },
   11: { type: 'game', team: 'SF', dimmed: true },
   14: { type: 'game', team: 'AZ' },
   18: { type: 'claimed' },
@@ -1540,7 +1544,7 @@ function HeroCheck({
   );
 }
 
-// The COL April-7 cell — the animation target. Forwards a ref to the badge so
+// The COL April-6 cell — the animation target. Forwards a ref to the badge so
 // the parent can measure it and anchor the cursor + popover.
 function HeroAnimatedColCell({
   badgeRef,
@@ -1718,7 +1722,7 @@ function HeroPopover({
                 className="text-[12px] text-[#8e8985]"
                 style={{ marginTop: 2 }}
               >
-                Tuesday, April 7, 2026
+                Tuesday, April 6, 2027
               </div>
             </div>
           </div>
@@ -1979,7 +1983,7 @@ function HeroCalendar() {
           className="text-[13px] text-[#8e8985] text-left"
           style={{ marginBottom: 14 }}
         >
-          April 2026
+          April 2027
         </div>
         <div className="grid grid-cols-7" style={{ gap: 4 }}>
           {['S', 'M', 'T', 'W', 'T', 'F', 'S'].map((d, i) => (
@@ -1991,12 +1995,12 @@ function HeroCalendar() {
               {d}
             </div>
           ))}
-          {Array.from({ length: 3 }).map((_, i) => (
+          {Array.from({ length: 4 }).map((_, i) => (
             <div key={`e-${i}`} />
           ))}
           {Array.from({ length: 30 }).map((_, i) => {
             const day = i + 1;
-            if (day === 7) {
+            if (day === 6) {
               return (
                 <HeroAnimatedColCell
                   key={day}
