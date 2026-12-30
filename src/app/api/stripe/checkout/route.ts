@@ -58,8 +58,8 @@ export async function POST() {
       ? { trial_period_days: 30, metadata: { userId: user.id } }
       : { metadata: { userId: user.id } },
     allow_promotion_codes: true,
-    success_url: `${baseUrl}/dashboard/settings?subscription=success`,
-    cancel_url: `${baseUrl}/dashboard/settings?subscription=cancelled`,
+    success_url: `${baseUrl}/dashboard/profile?subscription=success`,
+    cancel_url: `${baseUrl}/dashboard/profile?subscription=cancelled`,
     metadata: { userId: user.id },
   });
 
